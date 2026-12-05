@@ -298,7 +298,6 @@ Contributed to backend .
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -308,15 +307,18 @@ Contributed to backend .
     height="165"
   />
   <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdalhmanalfoly&layout=compact&langs_count=10&hide_border=true&theme=transparent"
-  alt="Most Used Languages"
-  height="165"
-/>
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdalhmanalfoly&layout=compact&langs_count=10&hide_border=true&theme=transparent"
+    alt="Most Used Languages"
+    height="165"
+  />
 </p>
 
 <p align="center">
   <a href="https://github.com/abdalhmanalfoly?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+    <img
+      src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="Explore repositories"
+    />
   </a>
 </p>
 
