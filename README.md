@@ -309,7 +309,7 @@ Contributed to backend .
     height="170"
   />
   <img
-    src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=abdalhmanalfoly&layout=compact&hide_border=true&bg_color=071426&title_color=38BDF8&text_color=E6EDF3"
+    src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=abdalhmanalfoly&layout=compact&langs_count=10&hide_border=true&bg_color=071426&title_color=38BDF8&text_color=E6EDF3"
     alt="Most used programming languages"
     height="170"
   />
