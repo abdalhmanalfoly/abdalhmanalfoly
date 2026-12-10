@@ -300,26 +300,27 @@ Contributed to backend .
 
 ## 📊 GitHub Statistics
 
+<h2 align="center">GitHub Analytics</h2>
+
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=abdalhmanalfoly&show_icons=true&hide_border=true&theme=transparent"
-    alt="GitHub Statistics"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdalhmanalfoly&layout=compact&langs_count=10&hide_border=true&theme=transparent"
-    alt="Most Used Languages"
-    height="165"
-  />
+  <img src="https://ghstats.dev/api/card?username=abdalhmanalfoly&theme=midnight" width="49%" />
+  <img src="https://ghstats.dev/api/langs?username=abdalhmanalfoly&theme=midnight&layout=compact" width="49%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/abdalhmanalfoly?tab=repositories">
-    <img
-      src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Explore repositories"
-    />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=abdalhmanalfoly&theme=tokyonight&hide_border=true&background=071426&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="80%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abdalhmanalfoly&theme=onestar&no-frame=true&no-bg=true&column=4" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdalhmanalfoly&bg_color=071426&color=38BDF8&line=0EA5E9&point=BAE6FD&area=true&hide_border=true" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abdalhmanalfoly/abdalhmanalfoly/output/github-snake.svg" width="100%" />
 </p>
 
 ---
