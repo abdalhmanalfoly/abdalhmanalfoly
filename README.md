@@ -298,21 +298,58 @@ Contributed to backend .
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <h2 align="center">GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=abdalhmanalfoly&theme=midnight" width="49%" />
-  <img src="https://ghstats.dev/api/langs?username=abdalhmanalfoly&theme=midnight&layout=compact" width="49%" />
+  <img
+    src="https://github-readme-stats-salesp07.vercel.app/api?username=abdalhmanalfoly&show_icons=true&hide_border=true&bg_color=071426&title_color=38BDF8&text_color=E6EDF3&icon_color=0EA5E9&ring_color=38BDF8"
+    alt="GitHub overall statistics"
+    height="170"
+  />
+  <img
+    src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=abdalhmanalfoly&layout=compact&hide_border=true&bg_color=071426&title_color=38BDF8&text_color=E6EDF3"
+    alt="Most used programming languages"
+    height="170"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abdalhmanalfoly&bg_color=071426&color=38BDF8&line=0EA5E9&point=BAE6FD&area=true&hide_border=true" width="100%" />
+  <img
+    src="https://streak-stats.demolab.com/?user=abdalhmanalfoly&hide_border=true&background=071426&border=1E3A5F&ring=0EA5E9&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=93C5FD&dates=93C5FD&stroke=1E3A5F"
+    alt="GitHub contribution streak"
+    width="700"
+  />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abdalhmanalfoly/abdalhmanalfoly/output/snake.svg" width="100%" />
+  <img
+    src="https://trophy.ryglcloud.net/?username=abdalhmanalfoly&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8"
+    alt="GitHub profile trophies"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abdalhmanalfoly&bg_color=071426&color=93C5FD&line=0EA5E9&point=38BDF8&area=true&area_color=0E7490&hide_border=true"
+    alt="GitHub contribution activity graph"
+    width="95%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/abdalhmanalfoly/abdalhmanalfoly/output/snake.svg"
+    alt="GitHub contribution snake animation"
+    width="95%"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/abdalhmanalfoly?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-071426?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=071426" alt="Explore repositories" />
+  </a>
 </p>
 
 ---
