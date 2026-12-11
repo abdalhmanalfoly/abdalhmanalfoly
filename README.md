@@ -99,7 +99,7 @@
   <img src="https://img.shields.io/badge/Python_Backends-16A34A?style=flat-square&logo=python&logoColor=white" />
 </p>
 
-<h3>🟣 AI Engineering <sub>(Growing Focus)</sub></h3>
+<h3>🟣 AI Engineering </h3>
 <p>
   <img src="https://img.shields.io/badge/RAG-9333EA?style=flat-square" />
   <img src="https://img.shields.io/badge/Embeddings-9333EA?style=flat-square" />
