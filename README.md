@@ -188,23 +188,34 @@
 
 ---
 
-
 ## 📬 Contact
 
 <p align="center">
-  <a href="https://portfolio-me-main.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <a href="https://portfolio-me-main.vercel.app/" title="Portfolio">
+    <img src="https://skillicons.dev/icons?i=vercel" width="55" alt="Portfolio" />
   </a>
-  <a href="https://github.com/abdalhmanalfoly">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  &nbsp;&nbsp;
+  <a href="https://github.com/abdalhmanalfoly" title="GitHub">
+    <img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" />
   </a>
-  <a href="https://wa.me/201026981795">
-    <img src="https://img.shields.io/badge/WhatsApp-Contact_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  &nbsp;&nbsp;
+  <a href="https://wa.me/201026981795" title="WhatsApp">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="55" alt="WhatsApp" />
   </a>
-  <a href="https://www.facebook.com/abdalrhman.foly/">
-    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  &nbsp;&nbsp;
+  <a href="https://www.facebook.com/abdalrhman.foly/" title="Facebook">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="55" alt="Facebook" />
   </a>
-  <a href="https://www.linkedin.com/in/abdalrhman-foly-318722268/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abdalrhman-foly-318722268/" title="LinkedIn">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="55" alt="LinkedIn" />
   </a>
+</p>
+
+<p align="center">
+  <b>Portfolio</b> &nbsp;/&nbsp;
+  <b>GitHub</b> &nbsp;/&nbsp;
+  <b>WhatsApp</b> &nbsp;/&nbsp;
+  <b>Facebook</b> &nbsp;/&nbsp;
+  <b>LinkedIn</b>
 </p>
