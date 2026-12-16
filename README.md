@@ -159,7 +159,7 @@
 
 <p align="center">
   <img
-    src="https://trophy.ryglcloud.net/?username=abdalhmanalfoly&theme=algolia&no-frame=true&no-bg=true&column=3&limit=3&margin-w=8"
+    src="https://trophy.ryglcloud.net/?username=abdalhmanalfoly&theme=algolia&no-frame=true&no-bg=true&column=3&row=1&margin-w=8"
     alt="GitHub profile trophies"
   />
 </p>
