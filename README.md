@@ -43,6 +43,8 @@
 
 ## About Me
 
+<div align="center">
+
 <p>
   <font color="#E2E8F0">
     I enjoy building software, exploring intelligent systems, and turning ideas into practical applications.
@@ -67,6 +69,9 @@
     </font>
   </i>
 </p>
+
+</div>
+
 
 ---
 
@@ -243,4 +248,9 @@
   <a href="https://www.linkedin.com/in/abdalrhman-foly-318722268/" title="LinkedIn">
     <img src="https://skillicons.dev/icons?i=linkedin" width="55" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:radea4082@gmail.com" title="Email">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="55" alt="Email" />
+  </a>
+
 </p>
