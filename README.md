@@ -38,6 +38,39 @@
   <img src="https://komarev.com/ghpvc/?username=abdalhmanalfoly&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 </p>
 
+---
+
+
+## About Me
+
+<table>
+  <tr>
+    <td bgcolor="#071426" align="center">
+      <br/>
+      <p>
+        <font color="#E2E8F0">
+          I enjoy building software, exploring intelligent systems, and turning ideas into practical applications.
+          My work focuses on backend development, AI-powered applications, and agentic systems.
+        </font>
+      </p>
+      <br/>
+      <h3><font color="#38BDF8">Areas of Interest</font></h3>
+      <p>
+        <font color="#CBD5E1">
+          Backend Engineering &nbsp; • &nbsp; full stack • &nbsp; AI Engineering &nbsp; • &nbsp; LLM Applications
+          <br/><br/>
+          AI Agents &nbsp; • &nbsp; System Design &nbsp; • &nbsp; 3D Interactive Systems
+        </font>
+      </p>
+      <br/>
+      <p>
+        <i><font color="#94A3B8">Focused on building, experimenting, and continuously improving through real-world projects.</font></i>
+      </p>
+      <br/>
+    </td>
+  </tr>
+</table>
+
 
 ---
 
