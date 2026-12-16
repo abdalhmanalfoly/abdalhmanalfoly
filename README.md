@@ -191,31 +191,27 @@
 ## 📬 Contact
 
 <p align="center">
-  <a href="https://portfolio-me-main.vercel.app/" title="Portfolio">
-    <img src="https://skillicons.dev/icons?i=vercel" width="55" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/abdalhmanalfoly" title="GitHub">
-    <img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://wa.me/201026981795" title="WhatsApp">
-    <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="55" alt="WhatsApp" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.facebook.com/abdalrhman.foly/" title="Facebook">
-    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="55" alt="Facebook" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/abdalrhman-foly-318722268/" title="LinkedIn">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="55" alt="LinkedIn" />
-  </a>
+  <i>You can reach me through any of the following platforms:</i>
 </p>
 
 <p align="center">
-  <b>Portfolio</b> &nbsp;/&nbsp;
-  <b>GitHub</b> &nbsp;/&nbsp;
-  <b>WhatsApp</b> &nbsp;/&nbsp;
-  <b>Facebook</b> &nbsp;/&nbsp;
-  <b>LinkedIn</b>
+  <a href="https://portfolio-me-main.vercel.app/" title="Visit my Portfolio">
+    <img src="https://img.icons8.com/fluency/96/domain.png" width="55" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/abdalhmanalfoly" title="GitHub">
+    <img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/201026981795" title="WhatsApp">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="55" alt="WhatsApp" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/abdalrhman.foly/" title="Facebook">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="55" alt="Facebook" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abdalrhman-foly-318722268/" title="LinkedIn">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="55" alt="LinkedIn" />
+  </a>
 </p>
