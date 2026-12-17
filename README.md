@@ -56,7 +56,7 @@
 
 <p>
   <font color="#CBD5E1">
-    Backend Engineering &nbsp; • &nbsp; AI Engineering &nbsp; • &nbsp; LLM Applications
+    Backend Engineering &nbsp; • &nbsp; Full stack • &nbsp; AI Engineering &nbsp; • &nbsp; LLM Applications
     <br/>
     AI Agents &nbsp; • &nbsp; System Design &nbsp; • &nbsp; 3D Interactive Systems
   </font>
