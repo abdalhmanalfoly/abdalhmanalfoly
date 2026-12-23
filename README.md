@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <b>Backend Engineering | Full-Stack Development | ML && AI </b>
+  <b>Backend Engineering | Full-Stack Development | ML & AI </b>
 </p>
 
 <p align="center">
