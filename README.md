@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <b>Backend Engineering | Full-Stack Development | ML & AI </b>
+  <b>Backend & Full-Stack Engineer | AI/ML | Agentic AI & Intelligent Systems | 3D Interactive Systems | AI Student Sphinx University </b>
 </p>
 
 <p align="center">
